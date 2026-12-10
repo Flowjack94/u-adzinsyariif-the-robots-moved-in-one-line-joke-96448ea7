@@ -1,5 +1,6 @@
 # The Robots Moved In: One-Line Joke Contest
 
+![Bounty](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)
 ![Rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Flowjack94/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/rank.svg)
 ![Reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Flowjack94/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/reward.svg)
 

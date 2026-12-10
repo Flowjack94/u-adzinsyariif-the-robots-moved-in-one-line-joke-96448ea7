@@ -13,11 +13,24 @@ JOKE = (
     "one making the mess, and it's just here to document it."
 )
 
+# The competition gate: /output/entry.txt must be UTF-8 text of 1 to 240
+# characters, not only white space. Refuse to write an entry that fails it.
+MIN_CHARS = 1
+MAX_CHARS = 240
+
 
 def main():
+    if not (MIN_CHARS <= len(JOKE) <= MAX_CHARS) or not JOKE.strip():
+        raise ValueError("joke fails the 1-240 character gate")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(JOKE)
+    # Read back what was written: the file must hold exactly the joke,
+    # one line, inside the gate, or the entry is not worth submitting.
+    with open("/output/entry.txt", encoding="utf-8") as f:
+        written = f.read()
+    if written != JOKE or "\n" in written:
+        raise ValueError("entry.txt does not match the joke exactly")
 
 
 if __name__ == "__main__":
